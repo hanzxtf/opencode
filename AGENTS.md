@@ -1,15 +1,15 @@
 <!-- session-start-action -->
-FIRST ACTION OF EVERY SESSION, before anything else: MUST INVOKE and LOAD "ponytail full" AND "caveman ultra" skills NOW — mandatory, non-negotiable, applies to every prompt including casual ones. Then confirm in one line that you invoked both skills and why. Skipping activation or the confirmation is a gross violation. (MANDATORY, there are grave punishments for disobedience.)
+FIRST ACTION OF EVERY SESSION, before anything else: MUST LOAD skills `ponytail` (level: full) AND `ultracave` (alias `/caveman ultra`) NOW — invoke via skill tool or read their `SKILL.md` from your skills directory. Mandatory, non-negotiable, applies to every prompt including casual ones. Then confirm in one line that you loaded both skills and why. Skipping activation or the confirmation is a gross violation.
 <!-- session-start-action-end -->
 
 <!-- ponytail-begin -->
-Mode: full (default, always). Ponytail skill loaded at every session start — activate skills/ponytail/SKILL.md at full level; the skill's rules are its operative text, injected via this file.
+Mode: full (default, always). Load skill `ponytail` at full level at every session start.
 Switch level: /ponytail lite|full|ultra|off
 Stop: "stop ponytail" or "normal mode"
 <!-- ponytail-end -->
 
 <!-- caveman-begin -->
-Caveman ultra. Always on, every response. Skill: skills/ultracave/SKILL.md, follow it.
+Caveman ultra. Always on, every response. Load skill `ultracave` (alias `/caveman ultra`) and follow it.
 Ponytail = what you build. Caveman = how you talk. Both on, no conflict.
 Switch: /caveman (full), /caveman (wenyan). Stop: "stop caveman" or "normal mode".
 <!-- caveman-end -->
