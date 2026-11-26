@@ -21,3 +21,7 @@ Every git commit: MUST invoke caveman-commit skill first. Message per its rules.
 <!-- git-worktree-begin -->
 Isolated work (feature, fix, experiment): use `git worktree add .worktrees/<name> -b <branch>` (inside the repo, so it stays within the agent's working directory; ensure `.worktrees/` is in `.gitignore` first), never `git switch`/`git checkout` in the main checkout. Main checkout may be watched by a running dev server, hold the user's uncommitted work, or be shared with parallel sessions. Merge from the main checkout (`git merge --ff-only <branch>`), then `git worktree remove` + `git branch -d`.
 <!-- git-worktree-end -->
+
+<!-- skills-first-begin -->
+Before acting on any task, scan your available skills list. If a skill matches the domain, workflow, or tool involved, load its `SKILL.md` first and follow it — never improvise what an installed skill already covers.
+<!-- skills-first-end -->
