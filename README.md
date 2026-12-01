@@ -18,6 +18,8 @@ The `skills/ig-*` skills (`ig-hook-extractor`, `ig-caption-writer`, `ig-carousel
 
 The `skills/paradedb-skill` skill is from [paradedb/agent-skills](https://github.com/paradedb/agent-skills), licensed under the [MIT License](https://opensource.org/licenses/MIT). See `skills/paradedb-skill/LICENSE`. Vendored: `SKILL.md`, `EXAMPLES.md`, `scripts/paradedb-docs` (fetches pages from the live docs site). Not vendored: the repo README, whose install instructions assume the repo layout.
 
+The `skills/pydantic`, `skills/building-pydantic-ai-agents`, `skills/pydantic-ai-harness`, `skills/logfire-instrumentation`, `skills/logfire-query` and `skills/logfire-evals` skills are from [pydantic/skills](https://github.com/pydantic/skills) (commit `06d0f39`), licensed under the [MIT License](https://opensource.org/licenses/MIT). See each skill's `LICENSE`. Not vendored: the other `logfire-*` skills, the `migrating-*` skills, and the `plugins/` tree. `logfire-query` works best with the Logfire MCP server, which is not configured here.
+
 The `skills/ffmpeg` skill is from [n0an/ffmpeg-skill](https://github.com/n0an/ffmpeg-skill), licensed under the [MIT License](https://opensource.org/licenses/MIT). See `skills/ffmpeg/LICENSE`.
 
 The `skills/auto-subtitles` skill is from [sketch-man/claude-skill-auto-subtitles](https://github.com/sketch-man/claude-skill-auto-subtitles), licensed under the [MIT License](https://opensource.org/licenses/MIT). See `skills/auto-subtitles/LICENSE`.
