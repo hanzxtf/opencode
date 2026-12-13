@@ -27,6 +27,6 @@ Before acting on any task, scan your available skills list. If a skill matches t
 <!-- skills-first-end -->
 
 <!-- gauntlet-trigger-begin -->
-Load skill `gauntlet-loop` before starting any task whose success bar is "better than" something — polish, beat, match, redesign, best-in-class, "make it feel professional", or any deliverable I would otherwise grade myself. Propose 2-3 named bars and stop. Do not run the loop unprompted.
-Skip: bug fixes, small edits, refactors, and anything the user already pinned a bar or spec to.
+Load `gauntlet-loop` for `/gauntlet-loop`, or high-stakes comparative work with no pinned spec (beat/match/rival a real reference or benchmark — design, copy, DX, RFC, perf, evals, audits). Propose 2-3 named, fetchable bars and stop.
+Skip: binary pass/fail specs, bug fixes, small edits, refactors, low-stakes drafts.
 <!-- gauntlet-trigger-end -->
