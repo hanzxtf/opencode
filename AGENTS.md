@@ -25,3 +25,8 @@ Isolated work (feature, fix, experiment): use `git worktree add .worktrees/<name
 <!-- skills-first-begin -->
 Before acting on any task, scan your available skills list. If a skill matches the domain, workflow, or tool involved, load its `SKILL.md` first and follow it — never improvise what an installed skill already covers.
 <!-- skills-first-end -->
+
+<!-- gauntlet-trigger-begin -->
+Load skill `gauntlet-loop` before starting any task whose success bar is "better than" something — polish, beat, match, redesign, best-in-class, "make it feel professional", or any deliverable I would otherwise grade myself. Propose 2-3 named bars and stop. Do not run the loop unprompted.
+Skip: bug fixes, small edits, refactors, and anything the user already pinned a bar or spec to.
+<!-- gauntlet-trigger-end -->
