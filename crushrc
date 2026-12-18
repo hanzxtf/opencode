@@ -11,7 +11,7 @@ permissions allow view ls grep glob
 
 # Reuse opencode MCP servers.
 mcp add context7 --type http --url "https://mcp.context7.com/mcp"
-mcp add playwright --type stdio --command npx --args -y --args @playwright/mcp@latest
+mcp add agent-browser --type stdio --command agent-browser --args mcp
 mcp add svelte --type stdio --command npx --args -y --args @sveltejs/mcp
 mcp add paradedb --type http --url "https://www.paradedb.com/docs/mcp"
 # disabled: prompts Wix OAuth on every start; re-enable if working on Wix apps

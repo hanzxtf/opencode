@@ -4,7 +4,7 @@
 # Wires up:
 #   ~/.gemini/config/AGENTS.md -> AGENTS.md   (global rules)
 #   ~/.gemini/config/skills    -> skills/     (auto-resolves new skills)
-#   MCP servers (context7, playwright, svelte, paradedb) via `agy mcp add`
+#   MCP servers (context7, agent-browser, svelte, paradedb) via `agy mcp add`
 set -euo pipefail
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -52,7 +52,7 @@ if command -v agy >/dev/null 2>&1; then
   }
 
   add_mcp_http context7 https://mcp.context7.com/mcp
-  add_mcp_stdio playwright npx @playwright/mcp@latest
+  add_mcp_stdio agent-browser agent-browser mcp
   add_mcp_stdio svelte npx -y @sveltejs/mcp
   add_mcp_http paradedb https://www.paradedb.com/docs/mcp
 else
@@ -71,7 +71,7 @@ verify() {
   if command -v agy >/dev/null 2>&1; then
     local listed name
     listed="$(agy mcp list 2>/dev/null || true)"
-    for name in context7 playwright svelte paradedb; do
+    for name in context7 agent-browser svelte paradedb; do
       if ! grep -qw "$name" <<<"$listed"; then
         echo "verify: mcp $name missing" >&2
         failed=1
