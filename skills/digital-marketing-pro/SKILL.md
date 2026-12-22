@@ -20,12 +20,12 @@ Bundle of 163 skills + 24 agents + Python tooling, vendored from
 ## How to use
 
 1. **Match the task to a sub-skill** (index below, or the full JSON at
-   `../../vendor/digital-marketing-pro/skills-index.json`).
+   `~/.config/opencode/vendor/digital-marketing-pro/skills-index.json`).
 2. **Read the sub-skill's SKILL.md before producing output** — most are
    intentionally thin and defer the actual rules to their reference files and
-   scripts: `../../vendor/digital-marketing-pro/skills/<name>/SKILL.md`
+   scripts: `~/.config/opencode/vendor/digital-marketing-pro/skills/<name>/SKILL.md`
    (plus any `references/` it points to, and `../../../` scripts it names).
-3. **Scripts** run with `python3` from `../../vendor/digital-marketing-pro/scripts/`.
+3. **Scripts** run with `python3` from `~/.config/opencode/vendor/digital-marketing-pro/scripts/`.
 4. **Bundle-internal `/digital-marketing-pro:<skill>` references** are doc
    links within this bundle — resolve them by reading that sub-skill's SKILL.md.
 5. **Do not inline or summarize**: follow the sub-skill's own mandatory
