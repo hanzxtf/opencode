@@ -14,3 +14,4 @@ mcp add context7 --type http --url "https://mcp.context7.com/mcp"
 mcp add agent-browser --type stdio --command agent-browser --args mcp
 mcp add svelte --type stdio --command npx --args -y --args @sveltejs/mcp
 mcp add paradedb --type http --url "https://www.paradedb.com/docs/mcp"
+mcp add context-mode --type stdio --command context-mode

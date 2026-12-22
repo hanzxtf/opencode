@@ -30,3 +30,7 @@ Before acting on any task, scan your available skills list. If a skill matches t
 Load `gauntlet-loop` for `/gauntlet-loop`, or high-stakes comparative work with no pinned spec (beat/match/rival a real reference or benchmark — design, copy, DX, RFC, perf, evals, audits). Propose 2-3 named, fetchable bars and stop.
 Skip: binary pass/fail specs, bug fixes, small edits, refactors, low-stakes drafts.
 <!-- gauntlet-trigger-end -->
+
+<!-- context-mode-begin -->
+Use `context-mode` (`ctx_*` tools) as much as possible to keep raw output out of the context window. Prefer `ctx_*` over raw shell dumps, full large file reads, log inspection, and web fetches; query indexed output instead of printing it whole. Only fall back to direct reads/commands when a targeted `ctx_*` call does not fit or is unavailable.
+<!-- context-mode-end -->
