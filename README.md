@@ -30,3 +30,5 @@ The ten `skills/hyperframes*` and `skills/media-use` skills (`hyperframes`, `hyp
 
 Not vendored from that repo: the 11 on-demand workflow skills (`product-launch-video`, `faceless-explainer`, `general-video`, `motion-graphics`, `music-to-video`, `slideshow`, `embedded-captions`, `talking-head-recut`, `pr-to-video`, `figma`, `remotion-to-hyperframes`), the `registry/blocks/` examples, and the six repo-internal skills under `.claude/skills` / `.agents/skills`. Install those per project with `npx hyperframes skills update` or the `hyperframes-registry` skill.
 
+The `skills/shopify` skill is from [Shopify/Shopify-AI-Toolkit](https://github.com/Shopify/Shopify-AI-Toolkit) (commit `edc77e4`, v1.21.6), licensed under the [MIT License](https://opensource.org/licenses/MIT). See `skills/shopify/LICENSE`. Not vendored: `skills/ucp`, the plugin manifests, and repo hooks/telemetry.
+
