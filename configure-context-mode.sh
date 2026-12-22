@@ -5,7 +5,7 @@
 #   - Global `context-mode` binary (latest via npm; requires Node.js >= 24.15.0)
 #   - OpenCode:    native in-process plugin + MCP + ctx-* skills via `context-mode setup`
 #   - Claude Code: native marketplace plugin + hooks via `context-mode setup` (if `claude` on PATH)
-#   - agy:         native plugin via `agy plugin install "$(npm root -g)/context-mode"` (if `agy` on PATH)
+#   - agy:         user stdio MCP (`context-mode server --agent gemini`) via `agy mcp add` (if `agy` on PATH; mcp-only)
 #   - Crush:       declarative stdio MCP in crushrc (mcp-only)
 #   - Hermes:      skipped (no native context-mode adapter)
 set -euo pipefail
@@ -65,17 +65,12 @@ else
 fi
 
 if command -v agy >/dev/null 2>&1; then
-  if agy plugin list 2>/dev/null | grep -qw "context-mode"; then
-    echo "agy plugin already installed: context-mode"
-  else
-    pkg_dir="$(npm root -g)/context-mode"
-    if [[ ! -d "$pkg_dir" ]]; then
-      echo "error: $pkg_dir not found" >&2
-      failed=1
-    elif ! agy plugin install "$pkg_dir"; then
-      echo "warning: agy plugin install failed for context-mode" >&2
-      failed=1
-    fi
+  agy_mcp_list="$(agy mcp list 2>/dev/null || true)"
+  if grep -qw "context-mode" <<<"$agy_mcp_list"; then
+    echo "agy mcp already registered: context-mode"
+  elif ! agy mcp add context-mode -- context-mode server --agent gemini; then
+    echo "warning: agy mcp add failed for context-mode" >&2
+    failed=1
   fi
 else
   echo "skip: agy not on PATH"
@@ -98,8 +93,10 @@ verify() {
   fi
 
   if command -v agy >/dev/null 2>&1; then
-    if ! agy plugin list 2>/dev/null | grep -qw "context-mode"; then
-      echo "verify: agy plugin context-mode missing" >&2
+    local listed
+    listed="$(agy mcp list 2>/dev/null || true)"
+    if ! grep -qw "context-mode" <<<"$listed"; then
+      echo "verify: agy mcp context-mode missing" >&2
       vfail=1
     fi
   fi
