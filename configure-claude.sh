@@ -109,8 +109,6 @@ if command -v claude >/dev/null 2>&1; then
   add_mcp_stdio agent-browser agent-browser mcp
   add_mcp_stdio svelte npx -y @sveltejs/mcp
   add_mcp_http paradedb "https://www.paradedb.com/docs/mcp"
-  # disabled: prompts Wix OAuth on every start; re-enable if working on Wix apps
-  # add_mcp_http wix-mcp-remote "https://mcp.wix.com/mcp"
 else
   echo "warning: claude CLI not found, skipping MCP registration" >&2
 fi
