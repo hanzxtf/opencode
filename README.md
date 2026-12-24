@@ -32,3 +32,5 @@ Not vendored from that repo: the 11 on-demand workflow skills (`product-launch-v
 
 The `skills/shopify` skill is from [Shopify/Shopify-AI-Toolkit](https://github.com/Shopify/Shopify-AI-Toolkit) (commit `edc77e4`, v1.21.6), licensed under the [MIT License](https://opensource.org/licenses/MIT). See `skills/shopify/LICENSE`. Not vendored: `skills/ucp`, the plugin manifests, and repo hooks/telemetry.
 
+The `skills/brandkit`, `skills/image-to-code`, `skills/imagegen-frontend-mobile` and `skills/imagegen-frontend-web` skills are from [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (commit `beb16b0`), licensed under the [MIT License](https://opensource.org/licenses/MIT). See the `LICENSE` in each skill directory.
+
